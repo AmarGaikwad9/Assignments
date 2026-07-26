@@ -1,0 +1,8 @@
+node_modules/
+.playwright-mcp/
+.vscode/
+playwright-report/
+test-results/
+dist/
+coverage/
+*.log
